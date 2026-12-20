@@ -1,0 +1,22 @@
+{
+  "project": "flutter_application_1",
+  "platform": "ios",
+  "github": {
+    "owner": "cai-f",
+    "repo": "hello_app"
+  },
+  "provider": "github",
+  "codemagic": {},
+  "bitrise": {},
+  "ios": {
+    "path": "ios",
+    "bundleId": "com.example.flutterApplication1"
+  },
+  "flutter": {
+    "version": "3.50.3",
+    "watch": {}
+  },
+  "reactNative": {},
+  "kmp": {},
+  "mobai": {}
+}
